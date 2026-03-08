@@ -1,0 +1,28 @@
+
+################################## DAY 12 {Web Application Attack} ###############################
+
+Web Application Attacks 
+
+1. Command Execution *
+2. File Upload *
+3. Parameter Tampering *	
+4. File Inclusion  
+5. XSS
+6. CSRF
+7. Brute Force on web App (HYDRA)
+
+$$$$$$$$$$$$$$$$$$$$$$$
+
+lfi rfi cheat sheet --> google it
+https://highon.coffee/blog/lfi-cheat-sheet/
+https://evi1us3r.wordpress.com/lfi-cheat-sheet/
+
+############WEBSITE
+
+1. https://www.owasp.org/index.php/Unrestricted_File_Upload 
+
+############
+Mutillidae - > Here you can check and hack 
+
+
+

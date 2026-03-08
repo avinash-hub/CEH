@@ -1,0 +1,106 @@
+###################### DAY5 ########################
+
+1. Install NESSUS in local machine :
+	Mailinator is the website where you can create temp mail address for you without any password (https://www.mailinator.com/)
+
+2. After Downloading the relevant package : 
+	dpkg -i put-the-file-.deb-path-here
+
+3. service nessusd start -> this cmd will help to start in our system
+
+4. Nessus by default port is : 8834
+
+5. Nessus is the OS Scanning Tool 
+
+6. In nessus free version we can scan only 16 IP at the same time 
+
+
+########################### 
+
+1. Metasploit Framework: Metasploit framework is an open source pen testing project that helps you to find out systems and application vulnerablities and exploit these framework.
+
+
+###### Exploits module always required a playload associate with them while running auxilliary's are opposite of them 
+
+# payloads : payload consist of code that runs remotely
+# Encoders : Encoders ensure that payload makes it to their destination
+# Nops : Nops keep the payload sizes consistent
+
+
+##### After gathering information about target system :
+
+1. Select the right exploit and then set the target
+2. Verify the exploit options to determine wheather the target system is vulnerable ti that exploit
+3. Select a payload
+4. Execute the Script
+
+
+###### Command used in metasploit:
+
+1. show
+2. search 
+3. info
+4. use
+5. set
+6. unset
+7. kill
+8. sessions
+9. jobs
+
+
+##### Some useful options :
+
+1. RHOST --> Remote Host (Vitim) IP Address
+2. RPOST --> Remote Port (Victim) Port Number 
+3. LHOST --> Local Host (Attacker) IP Address
+4. LPORT --> Local (Attacker) port to connect back on	
+5. SRVHOST --> Local Host(Attacker) IP address
+6. SRVPORT --> Locak(Attacker) port to connect back on 
+7. URIPATH /
+
+IP --> All IP Address discussed can be public or private IP
+
+
+########## Start Working on MetaSploit FrameWork ################
+
+Path : usr/share/metasploit-framework/modules/exploits/windows
+Exploit Code in MetaSploit : /usr/share/metasploit-framework/modules/exploits/windows/smb/ms08_067_netapi.rb
+
+1. Run service in the terminal : root@kali:~# service postgresql start
+2. root@kali:~# service postgresql status  ---> Check the status of the service
+3. root@kali:~# msfdb reinit  ---> reinitalizing the database and purging all the database 
+4. root@kali:~# msfconsole  ---> Launch in the console 
+5. command in the another terminal file
+6. after exploit use show options command (msf exploit(windows/smb/ms08_067_netapi) > show options)
+7. msf exploit(windows/smb/ms08_067_netapi) > set payload windows/adduser
+8. msf exploit(windows/smb/ms08_067_netapi) > show options
+9. 
+
+
+#### PayLoads :
+
+1. windows/adduser (Payload) : 
+2. windows/shell/reverse_tcp
+3. windows/vncinject/reverse_tcp
+4. windows/meterpreter/reverse_tcp  -------> it's called meterpreter (Advance level ) 
+	sysinfo :
+	getuid
+	getpid
+	ps
+	screenshot
+	search -f *.txt
+	download
+	upload
+	rm
+	background
+	sessions
+	hashdump
+
+
+
+
+
+
+
+
+
